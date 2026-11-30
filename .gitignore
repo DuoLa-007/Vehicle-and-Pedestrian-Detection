@@ -7,5 +7,10 @@ venv/
 .idea/
 .DS_Store
 Thumbs.db
-raw_data/
-processed_data/
+
+# Keep the raw_data directory visible, but do not publish competition data
+/raw_data/*
+!/raw_data/README.md
+
+# Keep processed outputs out of the public repository until redistribution is authorized
+/processed_data/
